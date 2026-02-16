@@ -1,0 +1,35 @@
+# ── Build outputs ───────────────────────────────────────────
+dist/
+dist-ssr/
+out/
+release/
+
+# ── Dependencies ────────────────────────────────────────────
+node_modules/
+
+# ── Environment / secrets ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editor ──────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
